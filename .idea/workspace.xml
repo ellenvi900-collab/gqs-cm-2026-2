@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="bdd766a6-d12a-410e-8d06-9b4e29834db5" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/tarefa_01" beforeDir="false" />
-    </list>
+    <list default="true" id="bdd766a6-d12a-410e-8d06-9b4e29834db5" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -28,7 +29,7 @@
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "main",
+    "git-widget-placeholder": "feature/nova-funcionalidade",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "C:/Users/rafac/gqs-cm-2026-2",
     "node.js.detected.package.eslint": "true",
